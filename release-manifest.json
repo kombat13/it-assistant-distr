@@ -18,8 +18,8 @@
         {
           "name": "IT-Assistant-App-win-x64.zip",
           "url": "https://github.com/kombat13/it-assistant-distr/releases/download/v0.9.5/IT-Assistant-App-win-x64.zip",
-          "size": 178493408,
-          "sha256": "fe2a3ae5ee8c3296965a22ea97c46ce5ccfd5bacb2cb8be55ed16eccf62c8997",
+          "size": 178493108,
+          "sha256": "7e429bef92653fd2d7fca4380d059d30077897dde0834ffe027f57d9f56e58da",
           "target": "app",
           "archive": "zip"
         }

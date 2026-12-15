@@ -20,7 +20,7 @@ https://github.com/kombat13/it-assistant-distr/releases/download/v0.9.5/IT-Assis
 
 SHA-256 установщика `IT-Assistant-Setup.exe`:
 
-`661DA19EE18312B1EE55C4D458BE74B30B31C188E47935B3793D0EB958DBE7B4`
+`EF04FFBDDF3C25A4A6A6D04E74F6940818E1353A76AFB7C7497A844E49BACDDB`
 
 Проверка файла одной строкой PowerShell:
 
