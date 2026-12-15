@@ -142,9 +142,12 @@ function Get-LocalAssets {
     return @{ Components = $components; App = $app }
 }
 function Ensure-Release([string]$Tag, [string]$Title, [string]$NotesFile, $Assets) {
-    $exists = $true
+    $oldPref = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
     $view = & gh release view $Tag --repo $Repo --json assets,isPrerelease,url 2>$null
-    if ($LASTEXITCODE -ne 0) { $exists = $false }
+    $viewCode = $LASTEXITCODE
+    $ErrorActionPreference = $oldPref
+    $exists = ($viewCode -eq 0)
     if (-not $exists) {
         Write-Host "Создание prerelease $Tag в $Repo…"
         & gh release create $Tag --repo $Repo --prerelease --title $Title --notes-file $NotesFile
@@ -212,10 +215,15 @@ function Verify-PublicRelease([string]$Tag, $Assets) {
     Write-Host "Публичная проверка $Tag пройдена: $($Assets.Count) assets, $($rel.html_url)"
 }
 function Ensure-Gh {
+    $oldPref = $ErrorActionPreference
+    $ErrorActionPreference = 'Continue'
     $null = & gh --version 2>$null
-    if ($LASTEXITCODE -ne 0) { throw 'GitHub CLI (gh) не установлен.' }
+    $versionCode = $LASTEXITCODE
     & gh auth status *> $null
-    if ($LASTEXITCODE -ne 0) { throw 'GitHub CLI не авторизован. Выполните: gh auth login' }
+    $authCode = $LASTEXITCODE
+    $ErrorActionPreference = $oldPref
+    if ($versionCode -ne 0) { throw 'GitHub CLI (gh) не установлен.' }
+    if ($authCode -ne 0) { throw 'GitHub CLI не авторизован. Выполните: gh auth login' }
 }
 
 Test-LocalChecksums
