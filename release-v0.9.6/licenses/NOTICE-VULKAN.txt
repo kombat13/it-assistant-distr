@@ -1,0 +1,15 @@
+Vulkan backend component — IT Assistant
+=======================================
+
+Компонент llama-server-vulkan использует официальную сборку llama.cpp
+(ggml-org/llama.cpp), лицензия MIT, а также компоненты LLVM OpenMP
+(см. LICENSE-LLVM-OpenMP).
+
+Файлы архива получены из официального релиза:
+https://github.com/ggml-org/llama.cpp/releases/tag/b13269
+
+Vulkan SDK, Visual Studio, Python, LM Studio и права администратора не требуются.
+Используется установленный системный драйвер GPU и загрузчик vulkan-1.dll из
+Windows. Драйверы не устанавливаются и не обновляются приложением.
+Системный Vulkan-загрузчик не распространяется в составе компонента.
+Whisper STT использует CPU-реализацию и не заявляет поддержку Vulkan.

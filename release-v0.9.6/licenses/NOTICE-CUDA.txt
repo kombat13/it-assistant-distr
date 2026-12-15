@@ -1,0 +1,7 @@
+IT Assistant includes redistributable NVIDIA CUDA Runtime libraries
+(cudart64_12.dll, cublas64_12.dll, cublasLt64_12.dll) obtained from
+the official ggml-org/llama.cpp release b13269 CUDA 12.4 package.
+These libraries are distributed under the NVIDIA CUDA Toolkit End User
+License Agreement (EULA) and Attachment A. The full EULA text is included
+in NVIDIA-CUDA-EULA.txt. NVIDIA drivers and the full CUDA Toolkit are not
+included or installed.
