@@ -1,0 +1,28 @@
+# Большие бинарные файлы публикуются только через GitHub Releases, не в Git
+IT-Assistant-Setup.exe
+IT-Assistant-App*.zip
+it-assistant-manual-install.zip
+components/
+*.exe
+*.dll
+*.zip
+*.part[0-9][0-9][0-9]
+*.gguf
+*.onnx
+*.bin
+*.7z
+*.rar
+
+# Временные файлы публикации и проверки
+.publish-tmp/
+runtime/
+*.log
+
+# Пользовательские данные и секреты (не должны попадать в репозиторий)
+*installed.json
+*install-preferences.json
+*github-token*
+*.token
+*.key
+*.pem
+.env

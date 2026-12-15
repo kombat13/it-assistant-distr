@@ -1,0 +1,922 @@
+{
+  "schema_version": 1,
+  "app_version": "0.9.5",
+  "components": [
+    {
+      "id": "stt-large-v3-turbo-fp16",
+      "version": "1.0.0",
+      "name": "Whisper large-v3-turbo · FP16",
+      "description": "Максимальная точность распознавания на NVIDIA; на CPU медленнее.",
+      "architecture": "x64",
+      "target": "runtime/models/stt/large-v3-turbo-fp16",
+      "dependencies": [
+        "vad-silero"
+      ],
+      "license_status": "approved",
+      "license_name": "MIT",
+      "license_url": "https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2",
+      "official_source": "https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2",
+      "release_tag": "components-v0.9.5",
+      "release_name": "Whisper large-v3-turbo · FP16",
+      "installed_size": 1621666277,
+      "requirements": {
+        "min_ram_gb": 8,
+        "min_free_disk_gb": 2.2,
+        "recommended_cuda": true
+      },
+      "files": [
+        {
+          "name": "stt-large-v3-turbo-fp16-1.0.0.zip",
+          "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/stt-large-v3-turbo-fp16-1.0.0.zip",
+          "size": 1621670779,
+          "sha256": "1516e9e8d62b0acb38c2b13d992d2e3efa44a1e36cfb448218c998e6e302bc10",
+          "target": "runtime/models/stt/large-v3-turbo-fp16",
+          "archive": "zip",
+          "parts": [
+            {
+              "name": "stt-large-v3-turbo-fp16-1.0.0.zip.part001",
+              "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/stt-large-v3-turbo-fp16-1.0.0.zip.part001",
+              "size": 1572864000,
+              "sha256": "002e39b8bed1c2b363e06845b34cf104a40a5e3d06ff2f080229be67c8dd1026"
+            },
+            {
+              "name": "stt-large-v3-turbo-fp16-1.0.0.zip.part002",
+              "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/stt-large-v3-turbo-fp16-1.0.0.zip.part002",
+              "size": 48806779,
+              "sha256": "3fd92407f836e1f75d99003dab1f3d81c763eac4ca59cec3e17ed374f5160920"
+            }
+          ]
+        }
+      ],
+      "sources": {
+        "internet": [
+          {
+            "name": "config.json",
+            "url": "https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2/resolve/4df90f75321148c3a29a9e2351b7ddf8f5b115a8/config.json",
+            "size": 2263,
+            "sha256": "b0253ea6c0d3bea6b1e19e91a02acfd3b53f4467362efcb5a3e6b16c9b3a9b7e",
+            "target": "runtime/models/stt/large-v3-turbo-fp16/config.json"
+          },
+          {
+            "name": "model.bin",
+            "url": "https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2/resolve/4df90f75321148c3a29a9e2351b7ddf8f5b115a8/model.bin",
+            "size": 1617884929,
+            "sha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+            "target": "runtime/models/stt/large-v3-turbo-fp16/model.bin"
+          },
+          {
+            "name": "preprocessor_config.json",
+            "url": "https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2/resolve/4df90f75321148c3a29a9e2351b7ddf8f5b115a8/preprocessor_config.json",
+            "size": 340,
+            "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+            "target": "runtime/models/stt/large-v3-turbo-fp16/preprocessor_config.json"
+          },
+          {
+            "name": "tokenizer.json",
+            "url": "https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2/resolve/4df90f75321148c3a29a9e2351b7ddf8f5b115a8/tokenizer.json",
+            "size": 2710337,
+            "sha256": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd",
+            "target": "runtime/models/stt/large-v3-turbo-fp16/tokenizer.json"
+          },
+          {
+            "name": "vocabulary.json",
+            "url": "https://huggingface.co/deepdml/faster-whisper-large-v3-turbo-ct2/resolve/4df90f75321148c3a29a9e2351b7ddf8f5b115a8/vocabulary.json",
+            "size": 1068114,
+            "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1",
+            "target": "runtime/models/stt/large-v3-turbo-fp16/vocabulary.json"
+          }
+        ],
+        "github": [
+          {
+            "name": "stt-large-v3-turbo-fp16-1.0.0.zip",
+            "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/stt-large-v3-turbo-fp16-1.0.0.zip",
+            "size": 1621670779,
+            "sha256": "1516e9e8d62b0acb38c2b13d992d2e3efa44a1e36cfb448218c998e6e302bc10",
+            "target": "runtime/models/stt/large-v3-turbo-fp16",
+            "archive": "zip",
+            "parts": [
+              {
+                "name": "stt-large-v3-turbo-fp16-1.0.0.zip.part001",
+                "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/stt-large-v3-turbo-fp16-1.0.0.zip.part001",
+                "size": 1572864000,
+                "sha256": "002e39b8bed1c2b363e06845b34cf104a40a5e3d06ff2f080229be67c8dd1026"
+              },
+              {
+                "name": "stt-large-v3-turbo-fp16-1.0.0.zip.part002",
+                "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/stt-large-v3-turbo-fp16-1.0.0.zip.part002",
+                "size": 48806779,
+                "sha256": "3fd92407f836e1f75d99003dab1f3d81c763eac4ca59cec3e17ed374f5160920"
+              }
+            ]
+          }
+        ],
+        "offline": [
+          {
+            "name": "stt-large-v3-turbo-fp16-1.0.0.zip",
+            "url": "",
+            "size": 1621670779,
+            "sha256": "1516e9e8d62b0acb38c2b13d992d2e3efa44a1e36cfb448218c998e6e302bc10",
+            "target": "runtime/models/stt/large-v3-turbo-fp16",
+            "archive": "zip",
+            "parts": [
+              {
+                "name": "stt-large-v3-turbo-fp16-1.0.0.zip.part001",
+                "url": "",
+                "size": 1572864000,
+                "sha256": "002e39b8bed1c2b363e06845b34cf104a40a5e3d06ff2f080229be67c8dd1026"
+              },
+              {
+                "name": "stt-large-v3-turbo-fp16-1.0.0.zip.part002",
+                "url": "",
+                "size": 48806779,
+                "sha256": "3fd92407f836e1f75d99003dab1f3d81c763eac4ca59cec3e17ed374f5160920"
+              }
+            ]
+          }
+        ]
+      },
+      "installed_files": [
+        {
+          "path": "runtime/models/stt/large-v3-turbo-fp16/config.json",
+          "size": 2263,
+          "sha256": "b0253ea6c0d3bea6b1e19e91a02acfd3b53f4467362efcb5a3e6b16c9b3a9b7e"
+        },
+        {
+          "path": "runtime/models/stt/large-v3-turbo-fp16/model.bin",
+          "size": 1617884929,
+          "sha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da"
+        },
+        {
+          "path": "runtime/models/stt/large-v3-turbo-fp16/preprocessor_config.json",
+          "size": 340,
+          "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711"
+        },
+        {
+          "path": "runtime/models/stt/large-v3-turbo-fp16/tokenizer.json",
+          "size": 2710337,
+          "sha256": "297b13372ac43916285644fb9687add3cc62ee2a1adb60da3dc25cc94c1871fd"
+        },
+        {
+          "path": "runtime/models/stt/large-v3-turbo-fp16/vocabulary.json",
+          "size": 1068114,
+          "sha256": "c69260f2ab26d659b7c398f9a2b2b48ed0df16c3b47d7326782fd9cba71690c1"
+        }
+      ]
+    },
+    {
+      "id": "stt-small-int8",
+      "version": "1.0.0",
+      "name": "Whisper small · INT8",
+      "description": "Быстрое распознавание на CPU для диктовки и заметок.",
+      "architecture": "x64",
+      "target": "runtime/models/stt/small-int8",
+      "dependencies": [
+        "vad-silero"
+      ],
+      "license_status": "approved",
+      "license_name": "MIT",
+      "license_url": "https://huggingface.co/Systran/faster-whisper-small",
+      "official_source": "https://huggingface.co/Systran/faster-whisper-small",
+      "release_tag": "components-v0.9.5",
+      "release_name": "Whisper small · INT8",
+      "installed_size": 486212612,
+      "requirements": {
+        "min_ram_gb": 8,
+        "min_free_disk_gb": 0.7
+      },
+      "files": [
+        {
+          "name": "stt-small-int8-1.0.0.zip",
+          "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/stt-small-int8-1.0.0.zip",
+          "size": 486216988,
+          "sha256": "eb304201b2683a2d8375e0b5ec86eea7c2475427bec6c7de3025ad18ad149b59",
+          "target": "runtime/models/stt/small-int8",
+          "archive": "zip"
+        }
+      ],
+      "sources": {
+        "internet": [
+          {
+            "name": "config.json",
+            "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json",
+            "size": 2370,
+            "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+            "target": "runtime/models/stt/small-int8/config.json"
+          },
+          {
+            "name": "model.bin",
+            "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin",
+            "size": 483546902,
+            "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+            "target": "runtime/models/stt/small-int8/model.bin"
+          },
+          {
+            "name": "tokenizer.json",
+            "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json",
+            "size": 2203239,
+            "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+            "target": "runtime/models/stt/small-int8/tokenizer.json"
+          },
+          {
+            "name": "vocabulary.txt",
+            "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt",
+            "size": 459861,
+            "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+            "target": "runtime/models/stt/small-int8/vocabulary.txt"
+          }
+        ],
+        "github": [
+          {
+            "name": "stt-small-int8-1.0.0.zip",
+            "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/stt-small-int8-1.0.0.zip",
+            "size": 486216988,
+            "sha256": "eb304201b2683a2d8375e0b5ec86eea7c2475427bec6c7de3025ad18ad149b59",
+            "target": "runtime/models/stt/small-int8",
+            "archive": "zip"
+          }
+        ],
+        "offline": [
+          {
+            "name": "stt-small-int8-1.0.0.zip",
+            "url": "",
+            "size": 486216988,
+            "sha256": "eb304201b2683a2d8375e0b5ec86eea7c2475427bec6c7de3025ad18ad149b59",
+            "target": "runtime/models/stt/small-int8",
+            "archive": "zip"
+          }
+        ]
+      },
+      "installed_files": [
+        {
+          "path": "runtime/models/stt/small-int8/config.json",
+          "size": 2370,
+          "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828"
+        },
+        {
+          "path": "runtime/models/stt/small-int8/model.bin",
+          "size": 483546902,
+          "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+        },
+        {
+          "path": "runtime/models/stt/small-int8/tokenizer.json",
+          "size": 2203239,
+          "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+        },
+        {
+          "path": "runtime/models/stt/small-int8/vocabulary.txt",
+          "size": 459861,
+          "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+        }
+      ]
+    },
+    {
+      "id": "vad-silero",
+      "version": "1.0.0",
+      "name": "Silero VAD",
+      "description": "Определение речи и пауз; обязателен для распознавания.",
+      "architecture": "x64",
+      "target": "",
+      "dependencies": [],
+      "license_status": "approved",
+      "license_name": "MIT",
+      "license_url": "https://github.com/snakers4/silero-vad",
+      "official_source": "https://github.com/snakers4/silero-vad",
+      "release_tag": "components-v0.9.5",
+      "release_name": "Silero VAD",
+      "installed_size": 2204103,
+      "requirements": {
+        "min_free_disk_gb": 0.01
+      },
+      "files": [
+        {
+          "name": "silero_vad.onnx",
+          "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/silero_vad.onnx",
+          "size": 2204103,
+          "sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31",
+          "target": "runtime/models/vad/silero_vad.onnx"
+        }
+      ],
+      "sources": {
+        "internet": [
+          {
+            "name": "silero_vad.onnx",
+            "url": "https://raw.githubusercontent.com/snakers4/silero-vad/446da2ad95fc90d67a3b12e12ea3f5410b9b3ec4/src/silero_vad/data/silero_vad.onnx",
+            "size": 2204103,
+            "sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31",
+            "target": "runtime/models/vad/silero_vad.onnx"
+          }
+        ],
+        "github": [
+          {
+            "name": "silero_vad.onnx",
+            "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/silero_vad.onnx",
+            "size": 2204103,
+            "sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31",
+            "target": "runtime/models/vad/silero_vad.onnx"
+          }
+        ],
+        "offline": [
+          {
+            "name": "silero_vad.onnx",
+            "url": "",
+            "size": 2204103,
+            "sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31",
+            "target": "runtime/models/vad/silero_vad.onnx"
+          }
+        ]
+      },
+      "installed_files": [
+        {
+          "path": "runtime/models/vad/silero_vad.onnx",
+          "size": 2204103,
+          "sha256": "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31"
+        }
+      ]
+    },
+    {
+      "id": "llm-gemma4-e4b-q4-k-m",
+      "version": "1.0.0",
+      "name": "Gemma 4 E4B · Q4_K_M",
+      "description": "Локальная языковая модель для суфлёра, секретаря и ИИ-редактора.",
+      "architecture": "x64",
+      "target": "",
+      "dependencies": [],
+      "license_status": "approved",
+      "license_name": "Gemma Terms of Use",
+      "license_url": "https://ai.google.dev/gemma/terms",
+      "official_source": "https://huggingface.co/lmstudio-community/gemma-4-E4B-it-GGUF/tree/ba3d511128c36f7e39fe285956b5127cbd9c0637",
+      "release_tag": "components-v0.9.5",
+      "release_name": "Gemma 4 E4B · Q4_K_M",
+      "installed_size": 5335289664,
+      "requirements": {
+        "min_ram_gb": 16,
+        "min_free_disk_gb": 6.0
+      },
+      "files": [
+        {
+          "name": "gemma-4-E4B-it-Q4_K_M.gguf",
+          "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/gemma-4-E4B-it-Q4_K_M.gguf",
+          "size": 5335289664,
+          "sha256": "3f72a20a06f626c78e6c475ae07a64c88b2663149c0f6197b56bf7cf1f37585c",
+          "target": "runtime/models/llm/gemma-4-E4B-it-Q4_K_M.gguf",
+          "parts": [
+            {
+              "name": "gemma-4-E4B-it-Q4_K_M.gguf.part001",
+              "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/gemma-4-E4B-it-Q4_K_M.gguf.part001",
+              "size": 1572864000,
+              "sha256": "5b614e0c24b54af6da9a36eb34fadca450583ee9e581b878dddd2eea71b31547"
+            },
+            {
+              "name": "gemma-4-E4B-it-Q4_K_M.gguf.part002",
+              "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/gemma-4-E4B-it-Q4_K_M.gguf.part002",
+              "size": 1572864000,
+              "sha256": "057799d39ff842db10721614d6dda169b5e2f1dfcc53df8e3b7d292a9ed0a055"
+            },
+            {
+              "name": "gemma-4-E4B-it-Q4_K_M.gguf.part003",
+              "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/gemma-4-E4B-it-Q4_K_M.gguf.part003",
+              "size": 1572864000,
+              "sha256": "024e24ce39424cc70de74141944d90e4ff674bc1f39d098afca03720e287c5e7"
+            },
+            {
+              "name": "gemma-4-E4B-it-Q4_K_M.gguf.part004",
+              "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/gemma-4-E4B-it-Q4_K_M.gguf.part004",
+              "size": 616697664,
+              "sha256": "26591af5e0a214fbe41d2547ba2a85e4eec66b82064e0fda831a9b7415d41985"
+            }
+          ]
+        }
+      ],
+      "sources": {
+        "internet": [
+          {
+            "name": "gemma-4-E4B-it-Q4_K_M.gguf",
+            "url": "https://huggingface.co/lmstudio-community/gemma-4-E4B-it-GGUF/resolve/ba3d511128c36f7e39fe285956b5127cbd9c0637/gemma-4-E4B-it-Q4_K_M.gguf",
+            "size": 5335289664,
+            "sha256": "3f72a20a06f626c78e6c475ae07a64c88b2663149c0f6197b56bf7cf1f37585c",
+            "target": "runtime/models/llm/gemma-4-E4B-it-Q4_K_M.gguf"
+          }
+        ],
+        "github": [
+          {
+            "name": "gemma-4-E4B-it-Q4_K_M.gguf",
+            "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/gemma-4-E4B-it-Q4_K_M.gguf",
+            "size": 5335289664,
+            "sha256": "3f72a20a06f626c78e6c475ae07a64c88b2663149c0f6197b56bf7cf1f37585c",
+            "target": "runtime/models/llm/gemma-4-E4B-it-Q4_K_M.gguf",
+            "parts": [
+              {
+                "name": "gemma-4-E4B-it-Q4_K_M.gguf.part001",
+                "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/gemma-4-E4B-it-Q4_K_M.gguf.part001",
+                "size": 1572864000,
+                "sha256": "5b614e0c24b54af6da9a36eb34fadca450583ee9e581b878dddd2eea71b31547"
+              },
+              {
+                "name": "gemma-4-E4B-it-Q4_K_M.gguf.part002",
+                "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/gemma-4-E4B-it-Q4_K_M.gguf.part002",
+                "size": 1572864000,
+                "sha256": "057799d39ff842db10721614d6dda169b5e2f1dfcc53df8e3b7d292a9ed0a055"
+              },
+              {
+                "name": "gemma-4-E4B-it-Q4_K_M.gguf.part003",
+                "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/gemma-4-E4B-it-Q4_K_M.gguf.part003",
+                "size": 1572864000,
+                "sha256": "024e24ce39424cc70de74141944d90e4ff674bc1f39d098afca03720e287c5e7"
+              },
+              {
+                "name": "gemma-4-E4B-it-Q4_K_M.gguf.part004",
+                "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/gemma-4-E4B-it-Q4_K_M.gguf.part004",
+                "size": 616697664,
+                "sha256": "26591af5e0a214fbe41d2547ba2a85e4eec66b82064e0fda831a9b7415d41985"
+              }
+            ]
+          }
+        ],
+        "offline": [
+          {
+            "name": "gemma-4-E4B-it-Q4_K_M.gguf",
+            "url": "",
+            "size": 5335289664,
+            "sha256": "3f72a20a06f626c78e6c475ae07a64c88b2663149c0f6197b56bf7cf1f37585c",
+            "target": "runtime/models/llm/gemma-4-E4B-it-Q4_K_M.gguf",
+            "parts": [
+              {
+                "name": "gemma-4-E4B-it-Q4_K_M.gguf.part001",
+                "url": "",
+                "size": 1572864000,
+                "sha256": "5b614e0c24b54af6da9a36eb34fadca450583ee9e581b878dddd2eea71b31547"
+              },
+              {
+                "name": "gemma-4-E4B-it-Q4_K_M.gguf.part002",
+                "url": "",
+                "size": 1572864000,
+                "sha256": "057799d39ff842db10721614d6dda169b5e2f1dfcc53df8e3b7d292a9ed0a055"
+              },
+              {
+                "name": "gemma-4-E4B-it-Q4_K_M.gguf.part003",
+                "url": "",
+                "size": 1572864000,
+                "sha256": "024e24ce39424cc70de74141944d90e4ff674bc1f39d098afca03720e287c5e7"
+              },
+              {
+                "name": "gemma-4-E4B-it-Q4_K_M.gguf.part004",
+                "url": "",
+                "size": 616697664,
+                "sha256": "26591af5e0a214fbe41d2547ba2a85e4eec66b82064e0fda831a9b7415d41985"
+              }
+            ]
+          }
+        ]
+      },
+      "installed_files": [
+        {
+          "path": "runtime/models/llm/gemma-4-E4B-it-Q4_K_M.gguf",
+          "size": 5335289664,
+          "sha256": "3f72a20a06f626c78e6c475ae07a64c88b2663149c0f6197b56bf7cf1f37585c"
+        }
+      ]
+    },
+    {
+      "id": "llama-server-cpu",
+      "version": "b13269",
+      "name": "llama.cpp · CPU",
+      "description": "Официальная сборка llama-server для CPU (Windows x64).",
+      "architecture": "x64",
+      "target": "runtime/engines/llama.cpp/cpu",
+      "dependencies": [],
+      "license_status": "approved",
+      "license_name": "MIT",
+      "license_url": "https://github.com/ggml-org/llama.cpp",
+      "official_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269",
+      "release_tag": "components-v0.9.5",
+      "release_name": "llama.cpp · CPU",
+      "installed_size": 50688000,
+      "requirements": {
+        "min_ram_gb": 8
+      },
+      "files": [
+        {
+          "name": "llama-server-cpu-b13269.zip",
+          "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/llama-server-cpu-b13269.zip",
+          "size": 50711675,
+          "sha256": "529c299864a32ddf9e81c51922fbafcc2b0246176539c7417003335c1d37944a",
+          "target": "runtime/engines/llama.cpp/cpu",
+          "archive": "zip"
+        }
+      ],
+      "sources": {
+        "internet": [
+          {
+            "name": "llama-b13269-bin-win-cpu-x64.zip",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13269/llama-b13269-bin-win-cpu-x64.zip",
+            "size": 27236400,
+            "sha256": "a3e2427a5b3ad338328836e5a1567b3b93a0ac03a80551a3dc129255c45e5a8a",
+            "target": "runtime/engines/llama.cpp/cpu",
+            "archive": "zip"
+          }
+        ],
+        "github": [
+          {
+            "name": "llama-server-cpu-b13269.zip",
+            "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/llama-server-cpu-b13269.zip",
+            "size": 50711675,
+            "sha256": "529c299864a32ddf9e81c51922fbafcc2b0246176539c7417003335c1d37944a",
+            "target": "runtime/engines/llama.cpp/cpu",
+            "archive": "zip"
+          }
+        ],
+        "offline": [
+          {
+            "name": "llama-server-cpu-b13269.zip",
+            "url": "",
+            "size": 50711675,
+            "sha256": "529c299864a32ddf9e81c51922fbafcc2b0246176539c7417003335c1d37944a",
+            "target": "runtime/engines/llama.cpp/cpu",
+            "archive": "zip"
+          }
+        ]
+      },
+      "installed_files": [
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-base.dll",
+          "size": 858112,
+          "sha256": "52c081d6a89f931a348460e50f4bedf8570be924e9d4e588ad87b2d3508773a9"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-alderlake.dll",
+          "size": 1521664,
+          "sha256": "43b7ea0c30547c1c210854ef412daf3aaa7267face8b0492d811c3fee93c0534"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-cannonlake.dll",
+          "size": 1756672,
+          "sha256": "17bb3ce55e8005987cb7e4de6561820b41a4fc5e7a2159cdd5865b3ab85aca21"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-cascadelake.dll",
+          "size": 1726464,
+          "sha256": "5195e64f46387f209e29b7ddfcaa149a494607d938955be8fbd104c9bc76fa60"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-cooperlake.dll",
+          "size": 1735168,
+          "sha256": "85dda285afcae3f78dd859cc3106f12c3742589de6307b594d0062975cf85154"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-haswell.dll",
+          "size": 1528320,
+          "sha256": "ccdea2da69b3235f1cfecce9fca2c4c4a64f3059ac3a5b6757a99335c2ff8587"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-icelake.dll",
+          "size": 1735168,
+          "sha256": "f3bb8b6967a8992040e2da4bfe43e2e1495bb48a93c27d6a029a958b08cce9bd"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-ivybridge.dll",
+          "size": 1393664,
+          "sha256": "27157ef5465bae682dc40a58ff1997e4351acc514fba45234b5c3836c15e9e71"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-piledriver.dll",
+          "size": 1389056,
+          "sha256": "292885e64e26692547d035cae97e9df8a1934aedc001717c1a71d9940ba58b5e"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-sandybridge.dll",
+          "size": 1364992,
+          "sha256": "c6312d1367254cd40840b45f60f2f756ba363e4f96e7a2474cc2cd0a9dfe2f72"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-sapphirerapids.dll",
+          "size": 2013696,
+          "sha256": "e282207f0579a4e1e480cc9eaf243401ab76cf3d62ad063cdd7a8653ad7a36e8"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-skylakex.dll",
+          "size": 1747968,
+          "sha256": "47aabe3ed1711c04ffdea847b39eee46c640cffc8e5d01c93420c32e17d66b19"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-sse42.dll",
+          "size": 988160,
+          "sha256": "224a597aac77c01030e376c9b54b510e0029b2afefdac283558857e227bed927"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-x64.dll",
+          "size": 979968,
+          "sha256": "278544c27b41c72d9e99a9e78382c12f64d9dd2cb71b80b6941537a26158fccd"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-cpu-zen4.dll",
+          "size": 1743872,
+          "sha256": "42614f9ca59f1287a98c2256d7da7d6ca983a023be3ed97400339a7cec95e9bb"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml-rpc.dll",
+          "size": 250368,
+          "sha256": "8383cf74f30ccd89eb87e178f0652703bad165d66a7cfd90e0c7f4141805fcc7"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/ggml.dll",
+          "size": 78848,
+          "sha256": "67f692655a1cf592b78b918ce1b0e0e08107bd312ad12ca1e41b2d031d2bc0ce"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/libomp.dll",
+          "size": 856064,
+          "sha256": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/llama-common.dll",
+          "size": 8875008,
+          "sha256": "b87c1153f88bb765fdda6072859f75473a5b46672d251d827b664c8f99c73c72"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/llama-server-impl.dll",
+          "size": 10349568,
+          "sha256": "3a4d8013e4ec3defc9f9ef171ebf72e9b1485d58decdc96961105c48e6b27677"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/llama-server.exe",
+          "size": 10240,
+          "sha256": "51c54d87c7daa1a74fb5a4704ff1ce0b8f11f964f49e41b8df97e7c8e337e68c"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/llama.dll",
+          "size": 4420608,
+          "sha256": "e534d64505f4019084d5547e4285fae90a071112b009fc6bf776437458e5af69"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cpu/mtmd.dll",
+          "size": 3364352,
+          "sha256": "e5fb2a44c7a8d3f2b7dea2fb278d0139b38fa3b02da9af953ace01b20551821a"
+        }
+      ]
+    },
+    {
+      "id": "llama-server-cuda",
+      "version": "b13269",
+      "name": "llama.cpp · CUDA",
+      "description": "Официальная сборка llama-server с CUDA 12 для NVIDIA GPU.",
+      "architecture": "x64",
+      "target": "runtime/engines/llama.cpp/cuda",
+      "dependencies": [
+        "cuda-runtime"
+      ],
+      "license_status": "approved",
+      "license_name": "MIT + NVIDIA CUDA EULA",
+      "license_url": "https://docs.nvidia.com/cuda/eula/index.html",
+      "official_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269",
+      "release_tag": "components-v0.9.5",
+      "release_name": "llama.cpp · CUDA",
+      "installed_size": 928557056,
+      "requirements": {
+        "min_vram_gb": 6,
+        "requires_cuda": true
+      },
+      "files": [
+        {
+          "name": "llama-server-cuda-b13269.zip",
+          "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/llama-server-cuda-b13269.zip",
+          "size": 928581408,
+          "sha256": "18afbd826188e7c01e5559ecd3c73650109ec28544bfe041b8c17ac98342a45e",
+          "target": "runtime/engines/llama.cpp/cuda",
+          "archive": "zip"
+        }
+      ],
+      "sources": {
+        "internet": [
+          {
+            "name": "llama-b13269-bin-win-cuda-12.4-x64.zip",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13269/llama-b13269-bin-win-cuda-12.4-x64.zip",
+            "size": 410465320,
+            "sha256": "ed10ef113d381b33a4aa66efdfacf762e43c47030b986d100893683ac771887b",
+            "target": "runtime/engines/llama.cpp/cuda",
+            "archive": "zip"
+          }
+        ],
+        "github": [
+          {
+            "name": "llama-server-cuda-b13269.zip",
+            "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/llama-server-cuda-b13269.zip",
+            "size": 928581408,
+            "sha256": "18afbd826188e7c01e5559ecd3c73650109ec28544bfe041b8c17ac98342a45e",
+            "target": "runtime/engines/llama.cpp/cuda",
+            "archive": "zip"
+          }
+        ],
+        "offline": [
+          {
+            "name": "llama-server-cuda-b13269.zip",
+            "url": "",
+            "size": 928581408,
+            "sha256": "18afbd826188e7c01e5559ecd3c73650109ec28544bfe041b8c17ac98342a45e",
+            "target": "runtime/engines/llama.cpp/cuda",
+            "archive": "zip"
+          }
+        ]
+      },
+      "installed_files": [
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-base.dll",
+          "size": 858112,
+          "sha256": "52c081d6a89f931a348460e50f4bedf8570be924e9d4e588ad87b2d3508773a9"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-alderlake.dll",
+          "size": 1521664,
+          "sha256": "43b7ea0c30547c1c210854ef412daf3aaa7267face8b0492d811c3fee93c0534"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-cannonlake.dll",
+          "size": 1756672,
+          "sha256": "17bb3ce55e8005987cb7e4de6561820b41a4fc5e7a2159cdd5865b3ab85aca21"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-cascadelake.dll",
+          "size": 1726464,
+          "sha256": "5195e64f46387f209e29b7ddfcaa149a494607d938955be8fbd104c9bc76fa60"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-cooperlake.dll",
+          "size": 1735168,
+          "sha256": "85dda285afcae3f78dd859cc3106f12c3742589de6307b594d0062975cf85154"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-haswell.dll",
+          "size": 1528320,
+          "sha256": "ccdea2da69b3235f1cfecce9fca2c4c4a64f3059ac3a5b6757a99335c2ff8587"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-icelake.dll",
+          "size": 1735168,
+          "sha256": "f3bb8b6967a8992040e2da4bfe43e2e1495bb48a93c27d6a029a958b08cce9bd"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-ivybridge.dll",
+          "size": 1393664,
+          "sha256": "27157ef5465bae682dc40a58ff1997e4351acc514fba45234b5c3836c15e9e71"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-piledriver.dll",
+          "size": 1389056,
+          "sha256": "292885e64e26692547d035cae97e9df8a1934aedc001717c1a71d9940ba58b5e"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-sandybridge.dll",
+          "size": 1364992,
+          "sha256": "c6312d1367254cd40840b45f60f2f756ba363e4f96e7a2474cc2cd0a9dfe2f72"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-sapphirerapids.dll",
+          "size": 2013696,
+          "sha256": "e282207f0579a4e1e480cc9eaf243401ab76cf3d62ad063cdd7a8653ad7a36e8"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-skylakex.dll",
+          "size": 1747968,
+          "sha256": "47aabe3ed1711c04ffdea847b39eee46c640cffc8e5d01c93420c32e17d66b19"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-sse42.dll",
+          "size": 988160,
+          "sha256": "224a597aac77c01030e376c9b54b510e0029b2afefdac283558857e227bed927"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-x64.dll",
+          "size": 979968,
+          "sha256": "278544c27b41c72d9e99a9e78382c12f64d9dd2cb71b80b6941537a26158fccd"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cpu-zen4.dll",
+          "size": 1743872,
+          "sha256": "42614f9ca59f1287a98c2256d7da7d6ca983a023be3ed97400339a7cec95e9bb"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-cuda.dll",
+          "size": 877869056,
+          "sha256": "f38e4254f96952cf68800bd5164a3091b5556576a1d696da0a190ae9e9e67ba6"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml-rpc.dll",
+          "size": 250368,
+          "sha256": "8383cf74f30ccd89eb87e178f0652703bad165d66a7cfd90e0c7f4141805fcc7"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/ggml.dll",
+          "size": 78848,
+          "sha256": "67f692655a1cf592b78b918ce1b0e0e08107bd312ad12ca1e41b2d031d2bc0ce"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/libomp.dll",
+          "size": 856064,
+          "sha256": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/llama-common.dll",
+          "size": 8875008,
+          "sha256": "b87c1153f88bb765fdda6072859f75473a5b46672d251d827b664c8f99c73c72"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/llama-server-impl.dll",
+          "size": 10349568,
+          "sha256": "3a4d8013e4ec3defc9f9ef171ebf72e9b1485d58decdc96961105c48e6b27677"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/llama-server.exe",
+          "size": 10240,
+          "sha256": "51c54d87c7daa1a74fb5a4704ff1ce0b8f11f964f49e41b8df97e7c8e337e68c"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/llama.dll",
+          "size": 4420608,
+          "sha256": "e534d64505f4019084d5547e4285fae90a071112b009fc6bf776437458e5af69"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda/mtmd.dll",
+          "size": 3364352,
+          "sha256": "e5fb2a44c7a8d3f2b7dea2fb278d0139b38fa3b02da9af953ace01b20551821a"
+        }
+      ]
+    },
+    {
+      "id": "cuda-runtime",
+      "version": "12.4",
+      "name": "CUDA Runtime (NVIDIA)",
+      "description": "Распространяемые библиотеки CUDA: cudart, cuBLAS, cuBLASLt.",
+      "architecture": "x64",
+      "target": "runtime/engines/llama.cpp/cuda-runtime",
+      "dependencies": [],
+      "license_status": "approved",
+      "license_name": "NVIDIA CUDA EULA, Attachment A",
+      "license_url": "https://docs.nvidia.com/cuda/eula/index.html",
+      "official_source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269",
+      "release_tag": "components-v0.9.5",
+      "release_name": "CUDA Runtime (NVIDIA)",
+      "installed_size": 574138880,
+      "requirements": {
+        "requires_cuda": true
+      },
+      "files": [
+        {
+          "name": "cuda-runtime-12.4.zip",
+          "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/cuda-runtime-12.4.zip",
+          "size": 574218502,
+          "sha256": "821a141741f5f3302854936fb26648abe40704304c291be757e24ca9f0ff2c35",
+          "target": "runtime/engines/llama.cpp/cuda-runtime",
+          "archive": "zip"
+        }
+      ],
+      "sources": {
+        "internet": [
+          {
+            "name": "cudart-llama-bin-win-cuda-12.4-x64.zip",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13269/cudart-llama-bin-win-cuda-12.4-x64.zip",
+            "size": 391443627,
+            "sha256": "8c79a9b226de4b3cacfd1f83d24f962d0773be79f1e7b75c6af4ded7e32ae1d6",
+            "target": "runtime/engines/llama.cpp/cuda-runtime",
+            "archive": "zip"
+          }
+        ],
+        "github": [
+          {
+            "name": "cuda-runtime-12.4.zip",
+            "url": "https://github.com/kombat13/it-assistant-distr/releases/download/components-v0.9.5/cuda-runtime-12.4.zip",
+            "size": 574218502,
+            "sha256": "821a141741f5f3302854936fb26648abe40704304c291be757e24ca9f0ff2c35",
+            "target": "runtime/engines/llama.cpp/cuda-runtime",
+            "archive": "zip"
+          }
+        ],
+        "offline": [
+          {
+            "name": "cuda-runtime-12.4.zip",
+            "url": "",
+            "size": 574218502,
+            "sha256": "821a141741f5f3302854936fb26648abe40704304c291be757e24ca9f0ff2c35",
+            "target": "runtime/engines/llama.cpp/cuda-runtime",
+            "archive": "zip"
+          }
+        ]
+      },
+      "installed_files": [
+        {
+          "path": "runtime/engines/llama.cpp/cuda-runtime/cublas64_12.dll",
+          "size": 100033536,
+          "sha256": "e40202fe4223c1cd2d2dce7beec59e1ed61c7801bd827309183be9b50e358f4c"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda-runtime/cublasLt64_12.dll",
+          "size": 473551360,
+          "sha256": "2a896460bef60ed57ef32b0875812f355a6984e671d638bb632f5e8c1d7a831f"
+        },
+        {
+          "path": "runtime/engines/llama.cpp/cuda-runtime/cudart64_12.dll",
+          "size": 553984,
+          "sha256": "d28e42265da7462162a54da6b7a99ea4fa2caf8139d862bb500db875d0b32dfc"
+        }
+      ]
+    }
+  ]
+}

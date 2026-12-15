@@ -1,0 +1,8 @@
+IT Assistant includes Gemma 4 E4B IT Q4_K_M GGUF.
+Model: Gemma 4 E4B IT. Upstream model: Google Gemma.
+GGUF distribution: https://huggingface.co/lmstudio-community/gemma-4-E4B-it-GGUF
+Pinned revision: ba3d511128c36f7e39fe285956b5127cbd9c0637
+Use of Gemma models is governed by the Gemma Terms of Use:
+https://ai.google.dev/gemma/terms
+By installing or using this component you confirm that you have read and accepted
+the Gemma Terms of Use and the Gemma Prohibited Use Policy.
